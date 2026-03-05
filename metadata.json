@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Star Speller V3.2",
+  "description": "A gamified English vocabulary builder for elementary students.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
